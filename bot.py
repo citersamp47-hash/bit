@@ -10,7 +10,7 @@ import re
 
 # --- Konfigurasi Token ---
 # Ganti dengan token Discord bot kamu
-DISCORD_TOKEN = 'MTQwMjM5MzAyMjcyOTAzMTg0MA.G_XyxQ.BA1Cpoj_hqYIR_Rwq7BqZ0SaKNTJE5xrXOReRA'
+DISCORD_TOKEN = 'MTQxNDcwNzM3NTQ3MDAxODczMg.Gc7FKh.cvxc5my_iAqY_0dsZMpJfLl3ANhVRxGgMJePY8'
 
 # Ganti dengan kunci API Gemini kamu
 GEMINI_API_KEY = 'AIzaSyBBYrJUymu9_e4Q6THLc3i1OHBZFwwBtsI'
@@ -362,3 +362,4 @@ async def on_message(message):
             print(f'Terjadi kesalahan: {e}')
 
 client.run(DISCORD_TOKEN)
+
